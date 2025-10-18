@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js"></script>
+    <title>UI Colors</title>
+</head>
+
+<body>
+    <main class="container">
+        <div class="theme-toggle"></div>
+        <header class="header">
+            <h1>Color Template Showcase</h1>
+            <p class="text-muted">Visualize your color scheme with real components</p>
+        </header>
+
+        <!-- Color Swatches -->
+        <section class="section">
+            <h2>Color Palette</h2>
+            <div class="swatch-grid">
+                <div class="swatch" style="background: var(--bg);">
+                    <span>Background</span>
+                </div>
+                <div class="swatch" style="background: var(--bg-card);">
+                    <span>Card BG</span>
+                </div>
+                <div class="swatch" style="background: var(--bg-dark);">
+                    <span>Dark BG</span>
+                </div>
+                <div class="swatch" style="background: var(--primary);">
+                    <span>Primary</span>
+                </div>
+                <div class="swatch" style="background: var(--secondary);">
+                    <span>Secondary</span>
+                </div>
+                <div class="swatch" style="background: var(--highlight);">
+                    <span>Highlight</span>
+                </div>
+                <div class="swatch" style="background: var(--danger);">
+                    <span>Danger</span>
+                </div>
+                <div class="swatch" style="background: var(--warning);">
+                    <span>Warning</span>
+                </div>
+                <div class="swatch" style="background: var(--success);">
+                    <span>Success</span>
+                </div>
+                <div class="swatch" style="background: var(--info);">
+                    <span>Info</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Buttons -->
+        <section class="section">
+            <h2>Buttons</h2>
+            <div class="button-group">
+                <button class="btn btn-primary">Primary Button</button>
+                <button class="btn btn-secondary">Secondary Button</button>
+                <button class="btn-outline btn">Outline Button</button>
+                <button class="btn btn-danger">Danger Button</button>
+                <button class="btn btn-warning">Warning Button</button>
+                <button class="btn btn-success">Success Button</button>
+                <button class="btn btn-info">Info Button</button>
+            </div>
+            <div class="button-group" style="margin-top: 12px;">
+                <button class="btn btn-primary btn-sm">Small Primary</button>
+                <button class="btn btn-secondary btn-sm">Small Secondary</button>
+                <button class="btn-outline btn btn-sm">Small Outline</button>
+            </div>
+        </section>
+
+        <!-- Alerts -->
+        <section class="section">
+            <h2>Alerts</h2>
+            <div class="alert-stack">
+                <div class="alert alert-primary">
+                    <strong>Primary Alert:</strong> This is a primary alert message with important information.
+                </div>
+                <div class="alert alert-secondary">
+                    <strong>Secondary Alert:</strong> This is a secondary alert message for additional context.
+                </div>
+                <div class="alert alert-danger">
+                    <strong>Danger Alert:</strong> Something went wrong! Please check your input and try again.
+                </div>
+                <div class="alert alert-warning">
+                    <strong>Warning Alert:</strong> Please be careful with this action, it cannot be undone.
+                </div>
+                <div class="alert alert-success">
+                    <strong>Success Alert:</strong> Your changes have been saved successfully!
+                </div>
+                <div class="alert alert-info">
+                    <strong>Info Alert:</strong> Here's some helpful information you might want to know.
+                </div>
+            </div>
+        </section>
+
+        <!-- Cards -->
+        <section class="section">
+            <h2>Cards</h2>
+            <div class="card-grid">
+                <div class="card">
+                    <h3>Standard Card</h3>
+                    <p class="text-muted">This is a standard card component with default styling and border.</p>
+                    <button class="btn btn-primary btn-sm">Learn More</button>
+                </div>
+                <div class="card card-highlight">
+                    <h3>Highlighted Card</h3>
+                    <p class="text-muted">This card has a highlighted border to draw attention to important content.</p>
+                    <button class="btn btn-secondary btn-sm">View Details</button>
+                </div>
+                <div class="card">
+                    <h3>Another Card</h3>
+                    <p class="text-muted">Cards are great for organizing content into digestible sections.</p>
+                    <button class="btn-outline btn btn-sm">Explore</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Status Cards -->
+        <section class="section">
+            <h2>Status Cards</h2>
+            <div class="card-grid">
+                <div class="card card-danger">
+                    <h3>Error Status</h3>
+                    <p class="text-muted">Connection failed. Unable to reach the server.</p>
+                    <div class="badge-group">
+                        <span class="badge badge-danger">Critical</span>
+                    </div>
+                </div>
+                <div class="card card-warning">
+                    <h3>Warning Status</h3>
+                    <p class="text-muted">Your storage is almost full. Consider upgrading.</p>
+                    <div class="badge-group">
+                        <span class="badge badge-warning">Attention</span>
+                    </div>
+                </div>
+                <div class="card card-success">
+                    <h3>Success Status</h3>
+                    <p class="text-muted">All systems operational. Everything is running smoothly.</p>
+                    <div class="badge-group">
+                        <span class="badge badge-success">Active</span>
+                    </div>
+                </div>
+                <div class="card card-info">
+                    <h3>Info Status</h3>
+                    <p class="text-muted">New features available. Check out what's new!</p>
+                    <div class="badge-group">
+                        <span class="badge badge-info">Update</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Navigation -->
+        <section class="section">
+            <h2>Navigation</h2>
+            <nav class="nav">
+                <a href="#" class="nav-link active">Dashboard</a>
+                <a href="#" class="nav-link">Projects</a>
+                <a href="#" class="nav-link">Team</a>
+                <a href="#" class="nav-link">Settings</a>
+            </nav>
+        </section>
+
+        <!-- Badges -->
+        <section class="section">
+            <h2>Badges</h2>
+            <div class="badge-group">
+                <span class="badge badge-primary">Primary</span>
+                <span class="badge badge-secondary">Secondary</span>
+                <span class="badge-outline badge">Outline</span>
+                <span class="badge badge-danger">Danger</span>
+                <span class="badge badge-warning">Warning</span>
+                <span class="badge badge-success">Success</span>
+                <span class="badge badge-info">Info</span>
+            </div>
+        </section>
+
+        <!-- Form -->
+        <section class="section">
+            <h2>Form Elements</h2>
+            <form class="form" style="max-width: 600px;">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" placeholder="Enter your name">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" placeholder="you@example.com">
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" rows="4" placeholder="Write your message here..."></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="select">Select Option</label>
+                    <select id="select" class="form-select">
+                        <option>Option 1</option>
+                        <option>Option 2</option>
+                        <option>Option 3</option>
+                    </select>
+                </div>
+                <div class="button-group">
+                    <button type="submit" class="btn btn-primary">Submit Form</button>
+                    <button type="button" class="btn-outline btn">Cancel</button>
+                </div>
+            </form>
+        </section>
+
+        <!-- Progress Bars -->
+        <section class="section">
+            <h2>Progress Bars</h2>
+            <div class="progress-stack">
+                <div class="progress-item">
+                    <div class="progress-label">
+                        <span>Primary Progress</span>
+                        <span class="text-muted">75%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill progress-primary" style="width: 75%;"></div>
+                    </div>
+                </div>
+                <div class="progress-item">
+                    <div class="progress-label">
+                        <span>Success Progress</span>
+                        <span class="text-muted">90%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill progress-success" style="width: 90%;"></div>
+                    </div>
+                </div>
+                <div class="progress-item">
+                    <div class="progress-label">
+                        <span>Warning Progress</span>
+                        <span class="text-muted">45%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill progress-warning" style="width: 45%;"></div>
+                    </div>
+                </div>
+                <div class="progress-item">
+                    <div class="progress-label">
+                        <span>Danger Progress</span>
+                        <span class="text-muted">20%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill progress-danger" style="width: 20%;"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Grid -->
+        <section class="section">
+            <h2>Stats Cards</h2>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon stat-icon-primary">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="9" cy="7" r="4"></circle>
+                            <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                        </svg>
+                    </div>
+                    <div class="stat-content">
+                        <p class="stat-label">Total Users</p>
+                        <p class="stat-value">12,543</p>
+                        <p class="stat-change stat-change-success">+12.5%</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon stat-icon-success">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <line x1="12" y1="1" x2="12" y2="23"></line>
+                            <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                        </svg>
+                    </div>
+                    <div class="stat-content">
+                        <p class="stat-label">Revenue</p>
+                        <p class="stat-value">$45,231</p>
+                        <p class="stat-change stat-change-success">+8.2%</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon stat-icon-warning">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
+                        </svg>
+                    </div>
+                    <div class="stat-content">
+                        <p class="stat-label">Active Sessions</p>
+                        <p class="stat-value">2,345</p>
+                        <p class="stat-change stat-change-warning">-3.1%</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon stat-icon-info">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+                        </svg>
+                    </div>
+                    <div class="stat-content">
+                        <p class="stat-label">Conversion Rate</p>
+                        <p class="stat-value">3.24%</p>
+                        <p class="stat-change stat-change-success">+0.5%</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- List Group -->
+        <section class="section">
+            <h2>List Items</h2>
+            <div class="list-group">
+                <div class="list-item">
+                    <div class="list-item-content">
+                        <h4>First Item</h4>
+                        <p class="text-muted">This is a description of the first list item</p>
+                    </div>
+                    <span class="badge badge-primary">New</span>
+                </div>
+                <div class="list-item">
+                    <div class="list-item-content">
+                        <h4>Second Item</h4>
+                        <p class="text-muted">This is a description of the second list item</p>
+                    </div>
+                    <span class="badge badge-success">Active</span>
+                </div>
+                <div class="list-item">
+                    <div class="list-item-content">
+                        <h4>Third Item</h4>
+                        <p class="text-muted">This is a description of the third list item</p>
+                    </div>
+                    <span class="badge badge-warning">Pending</span>
+                </div>
+                <div class="list-item">
+                    <div class="list-item-content">
+                        <h4>Fourth Item</h4>
+                        <p class="text-muted">This is a description of the fourth list item</p>
+                    </div>
+                    <span class="badge badge-danger">Urgent</span>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+
+</html>
